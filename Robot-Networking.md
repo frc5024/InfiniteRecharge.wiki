@@ -1,4 +1,4 @@
-As mentioned in the [Deployment section](#deployment), all robot communications are done through the robot's internal network. 
+As mentioned in the [Deployment section](https://github.com/frc5024/InfiniteRecharge/wiki/Building-&-Deployment), all robot communications are done through the robot's internal network. 
 
 This network uses the following topology:
 ```
