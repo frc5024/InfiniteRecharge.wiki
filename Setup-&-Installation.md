@@ -1,4 +1,3 @@
-## Project setup & Installation
 
 This project has multiple components, each requiring their own tools and software versions.
 
